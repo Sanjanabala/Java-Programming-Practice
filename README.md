@@ -1,7 +1,5 @@
 # Java-Programming-Practice
 
-# Java Programming Practice
-
 ## Overview
 
 A collection of Java programs and selected LeetCode solutions
